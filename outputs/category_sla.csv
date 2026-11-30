@@ -1,0 +1,9 @@
+category,total_orders,breach_orders,breach_rate,avg_delivery_time_min
+Groceries,3850,420,0.109,28.2
+Fresh Produce,2450,380,0.155,32.5
+Dairy & Eggs,1980,210,0.106,26.8
+Bakery,1250,165,0.132,29.4
+Beverages,1680,145,0.086,24.6
+Snacks,1420,180,0.127,27.9
+Household,980,95,0.097,30.1
+Personal Care,720,68,0.094,25.3
