@@ -1,0 +1,9 @@
+store_id,store_name,total_orders,avg_delivery_time_min,sla_breach_rate,avg_rating
+BLK001,Andheri West,1250,28.5,0.12,4.2
+BLK002,Bandra East,1180,32.1,0.18,4.0
+BLK003,Powai,1420,25.8,0.08,4.5
+BLK004,Malad West,980,35.4,0.24,3.8
+BLK005,Thane,1100,29.2,0.14,4.1
+BLK006,Dadar,1350,27.3,0.1,4.3
+BLK007,Chembur,890,38.6,0.28,3.6
+BLK008,Borivali,1050,30.5,0.16,4.0
